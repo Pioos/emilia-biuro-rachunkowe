@@ -89,10 +89,10 @@
   },
   "geo": {
     "@type": "GeoCoordinates",
-    "latitude": 51.6012,
-    "longitude": 18.9392
+    "latitude": 51.5888863,
+    "longitude": 18.9239237
   },
-  "hasMap": "https://www.google.com/maps/search/?api=1&query=Paderewskiego+3A,+98-220+Zdu%C5%84ska+Wola",
+  "hasMap": "https://www.google.com/maps/search/?api=1&query=Paderewskiego+3A,+98-220+Zdu%C5%84ska+Wola&query_place_id=ChIJMWp-_H5cGkcRHVlnv4IHnDo",
   "openingHoursSpecification": [
     {
       "@type": "OpeningHoursSpecification",
@@ -141,8 +141,8 @@
     "@type": "GeoCircle",
     "geoMidpoint": {
       "@type": "GeoCoordinates",
-      "latitude": 51.6012,
-      "longitude": 18.9392
+      "latitude": 51.5888863,
+      "longitude": 18.9239237
     },
     "geoRadius": "30000"
   },
@@ -451,12 +451,12 @@
         któremu możesz <em>zaufać</em>
       </h1>
       <p class="hero-subtitle">
-        Kompleksowa obsługa finansowo-księgowa dla firm każdej wielkości.<br />
+        Pełna księgowość dla spółek z o.o. i bieżąca obsługa księgowa firm.<br />
         Zduńska Wola i cała Polska.
       </p>
       <div class="hero-actions">
         <a href="#kontakt" class="btn btn-primary">Umów bezpłatną konsultację</a>
-        <a href="#uslugi" class="btn btn-ghost">Nasze usługi</a>
+        <a href="/ksiegowosc-spolki-zoo" class="btn btn-ghost">Księgowość dla spółek</a>
       </div>
       <div class="hero-stats">
         <div class="stat">
@@ -530,7 +530,7 @@
 
       <div class="services-grid">
         <a class="service-card reveal-up" href="/pelna-ksiegowosc"
-          aria-label="Pełna księgowość w Zduńskiej Woli – szczegóły usługi" style="animation-delay:.05s">
+          aria-label="Pełna księgowość – prowadzenie ksiąg rachunkowych w Zduńskiej Woli" style="animation-delay:.05s">
           <div class="service-icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
               <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
@@ -549,7 +549,7 @@
             <li>Ewidencja środków trwałych</li>
           </ul>
           <span class="service-link">
-            Pełna księgowość w Zduńskiej Woli
+            Prowadzenie ksiąg rachunkowych w Zduńskiej Woli
             <span class="service-arrow" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                 <path d="M5 12h14M12 5l7 7-7 7" />
@@ -638,6 +638,44 @@
     </div>
   </section>
 
+  <!-- ===== OUTSOURCING KSIĘGOWOŚCI SPÓŁEK ===== -->
+  <section class="section outsourcing" id="outsourcing" aria-labelledby="outsourcing-title">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Outsourcing księgowości</span>
+        <h2 class="section-title" id="outsourcing-title">Księgowość spółki<br /><em>bez zatrudniania księgowej</em></h2>
+        <p class="section-desc">Zamiast etatu w firmie – stała, zewnętrzna obsługa księgowa spółki z o.o. Ustalamy zakres,
+          terminy i sposób przekazywania dokumentów, a na bieżąco prowadzimy księgi i rozliczenia.</p>
+      </div>
+
+      <div class="outsourcing-grid">
+        <div class="outsourcing-card reveal-up" style="animation-delay:.05s">
+          <h3>Bez kosztów etatu</h3>
+          <p>Nie ponosisz kosztów zatrudnienia księgowej: wynagrodzenia, urlopów, zwolnień lekarskich, szkoleń ani
+            oprogramowania. Płacisz za uzgodniony zakres obsługi.</p>
+        </div>
+        <div class="outsourcing-card reveal-up" style="animation-delay:.1s">
+          <h3>Ciągłość obsługi</h3>
+          <p>Księgowość nie zależy od jednej osoby w firmie. Terminy rozliczeń pilnuje biuro, a Ty masz stały kontakt z
+            osobą, która zna Twoją spółkę.</p>
+        </div>
+        <div class="outsourcing-card reveal-up" style="animation-delay:.15s">
+          <h3>Nowa spółka lub przejęcie ksiąg</h3>
+          <p>Otwieramy księgi nowej spółki albo przejmujemy je od dotychczasowego biura, także w trakcie roku.</p>
+        </div>
+        <div class="outsourcing-card reveal-up" style="animation-delay:.2s">
+          <h3>Kadry i płace w jednym miejscu</h3>
+          <p>Obsługę księgową spółki możesz połączyć z kadrami i płacami oraz obiegiem faktur w KSeF.</p>
+        </div>
+      </div>
+
+      <div class="outsourcing-cta reveal-up">
+        <a href="/ksiegowosc-spolki-zoo" class="btn btn-primary">Księgowość spółki z o.o.</a>
+        <a href="#kontakt" class="btn btn-ghost">Poproś o wycenę</a>
+      </div>
+    </div>
+  </section>
+
   <!-- ===== CENNIK ===== -->
   <section class="section pricing" id="cennik" aria-labelledby="cennik-title">
     <div class="container">
@@ -649,25 +687,31 @@
       </div>
 
       <div class="pricing-grid">
-        <a class="price-card reveal-up" href="/kpir-ryczalt" style="animation-delay:.05s">
-          <h3>Ewidencja ryczałtu</h3>
-          <p class="price-value"><span class="price-from">od</span> 250 zł <span class="price-unit">netto</span></p>
-          <p class="price-desc">Ewidencja przychodów dla firm rozliczających się ryczałtem ewidencjonowanym.</p>
+        <a class="price-card price-card--featured reveal-up" href="/ksiegowosc-spolki-zoo" style="animation-delay:.05s">
+          <h3>Księgowość spółki z o.o.</h3>
+          <p class="price-value price-value--text">Wycena po bezpłatnej analizie</p>
+          <p class="price-desc">Stała obsługa w outsourcingu zamiast etatu: księgi rachunkowe, CIT, VAT i sprawozdanie
+            finansowe. Cenę ustalamy indywidualnie, po omówieniu liczby dokumentów i zakresu obsługi.</p>
         </a>
-        <a class="price-card reveal-up" href="/kpir-ryczalt" style="animation-delay:.1s">
-          <h3>Księga przychodów i rozchodów</h3>
-          <p class="price-value"><span class="price-from">od</span> 250 zł <span class="price-unit">netto</span></p>
-          <p class="price-desc">Podatkowa księga przychodów i rozchodów (KPiR) dla jednoosobowych firm i wspólników.</p>
-        </a>
-        <a class="price-card reveal-up" href="/pelna-ksiegowosc" style="animation-delay:.15s">
+        <a class="price-card reveal-up" href="/pelna-ksiegowosc" style="animation-delay:.1s">
           <h3>Księgi rachunkowe</h3>
           <p class="price-value"><span class="price-from">od</span> 800 zł <span class="price-unit">netto</span></p>
           <p class="price-desc">Pełna księgowość dla spółek i firm zobowiązanych do prowadzenia ksiąg rachunkowych.</p>
         </a>
-        <a class="price-card reveal-up" href="/kadry-i-place" style="animation-delay:.2s">
+        <a class="price-card reveal-up" href="/kadry-i-place" style="animation-delay:.15s">
           <h3>Kadry i płace</h3>
           <p class="price-value"><span class="price-from">od</span> 70 zł <span class="price-unit">netto za pracownika</span></p>
           <p class="price-desc">Listy płac, umowy, ZUS i dokumentacja pracownicza.</p>
+        </a>
+        <a class="price-card reveal-up" href="/kpir-ryczalt" style="animation-delay:.2s">
+          <h3>Księga przychodów i rozchodów</h3>
+          <p class="price-value"><span class="price-from">od</span> 250 zł <span class="price-unit">netto</span></p>
+          <p class="price-desc">Podatkowa księga przychodów i rozchodów (KPiR) dla jednoosobowych firm i wspólników.</p>
+        </a>
+        <a class="price-card reveal-up" href="/kpir-ryczalt" style="animation-delay:.25s">
+          <h3>Ewidencja ryczałtu</h3>
+          <p class="price-value"><span class="price-from">od</span> 250 zł <span class="price-unit">netto</span></p>
+          <p class="price-desc">Ewidencja przychodów dla firm rozliczających się ryczałtem ewidencjonowanym.</p>
         </a>
       </div>
 
@@ -1050,7 +1094,7 @@
     <div class="container cta-inner">
       <div class="reveal-up">
         <h2>Gotowy na spokój ducha<br />w kwestiach finansowych?</h2>
-        <p>Pierwsza konsultacja jest bezpłatna. Porozmawiajmy o potrzebach Twojej firmy.</p>
+        <p>Pierwsza konsultacja jest bezpłatna. Porozmawiajmy o potrzebach Twojej firmy lub spółki.</p>
       </div>
       <div class="cta-actions reveal-up" style="animation-delay:.15s">
         <a href="#kontakt" class="btn btn-gold">Umów konsultację</a>
@@ -1122,11 +1166,13 @@
         <!-- Google Maps embed -->
         <div class="map-wrapper">
           <iframe title="Mapa dojazdu – Biuro Rachunkowe Emilia Motylska, Zduńska Wola"
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2466.512!2d18.9392!3d51.6012!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x471a3b3a4e2c3b3b%3A0x5c6f7e8d9a0b1c2d!2sPaderewskiego%203A%2C%2098-220%20Zdu%C5%84ska%20Wola!5e0!3m2!1spl!2spl!4v1708000000000!5m2!1spl!2spl"
+            src="https://www.google.com/maps?q=51.5888863,18.9239237&amp;z=16&amp;output=embed"
             width="100%" height="280" style="border:0; border-radius:6px;" allowfullscreen="" loading="lazy"
             referrerpolicy="no-referrer-when-downgrade">
           </iframe>
         </div>
+        <a class="btn btn-outline-light contact-directions"
+          href="https://www.google.com/maps/dir/?api=1&amp;destination=Paderewskiego+3A%2C+98-220+Zdu%C5%84ska+Wola&amp;destination_place_id=ChIJMWp-_H5cGkcRHVlnv4IHnDo">Wyznacz trasę</a>
       </div>
 
       <form class="contact-form reveal-right" id="contactForm" name="contact" method="POST" data-netlify="true"
@@ -1162,12 +1208,12 @@
           <label for="service">Interesująca usługa</label>
           <select id="service" name="service">
             <option value="">– Wybierz usługę –</option>
+            <option>Księgowość spółki z o.o. (outsourcing)</option>
             <option>Pełna księgowość</option>
             <option>KPiR i ryczałt</option>
             <option>Kadry i płace</option>
             <option>VAT i JPK</option>
             <option>Obsługa KSeF</option>
-            <option>Księgowość spółki z o.o.</option>
           </select>
         </div>
         <div class="form-group">
