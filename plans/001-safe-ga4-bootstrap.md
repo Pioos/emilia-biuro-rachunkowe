@@ -67,7 +67,6 @@ Existing inline bootstrap exemplar (`index.html:8-22`):
     wait_for_update: 500
   });
   gtag('set', 'ads_data_redaction', true);
-  gtag('set', 'url_passthrough', true);
 </script>
 ```
 
@@ -123,7 +122,7 @@ before any call to `updateGCM`, initialize `window.dataLayer`, define one local
 queue function matching Google's existing command shape
 (`function gtag() { window.dataLayer.push(arguments); }`),
 and enqueue exactly the current default consent fields plus
-`ads_data_redaction` and `url_passthrough` settings. Do not expose correctness
+the `ads_data_redaction` setting (`url_passthrough` was intentionally removed on 2026-12-11 to keep URLs free of `_gl`). Do not expose correctness
 to whether an HTML page happened to define a global function.
 
 Keep default storage values `denied` and enqueue the defaults before appending
