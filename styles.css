@@ -1696,6 +1696,11 @@ button:focus-visible {
   flex-direction: column;
 }
 
+.contact-directions {
+  align-self: flex-start;
+  margin-top: 1rem;
+}
+
 .contact-details {
   display: flex;
   flex-direction: column;
