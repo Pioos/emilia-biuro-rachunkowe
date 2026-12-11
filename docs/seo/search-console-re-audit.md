@@ -32,14 +32,24 @@ docs/seo/search-console-audit-2026-10-14.md
 
 Poprawki #1 (zapaść CTR na mobile na stronie głównej), #3 (świadome nic-nie-rób na `/kpir-ryczalt`), #4 (wizytówka Google/opinie, poza repo) i #5 (monitoring nowych zapytań) z audytu 2026-10-14 **nie zostały wdrożone** — patrz raport po szczegóły.
 
+## Zmiany wdrożone po audycie 2026-10-14 (do uwzględnienia przy ocenie)
+
+| Data publikacji | Commit | Zmiana | Dotyczy |
+| --- | --- | --- | --- |
+| 2026-10-30 | `3d61a20` | Strona główna: elementy hero (badge, H1, podtytuł, przyciski, statystyki) bez `reveal-up`, widoczne od pierwszego renderu (render delay LCP był 610 ms) | E4 (mobile CTR), wydajność |
+| 2026-10-30 | `b2da7b8` | `script.js`: biblioteka `gtag.js` ładowana po zdarzeniu `load` | wydajność, pomiar GA4 |
+| 2026-12-11 | `3430e2a` | Strona główna: sekcja "Cennik" (ewidencja ryczałtu od 250 zł, KPiR od 250 zł, księgi rachunkowe od 800 zł, kadry i płace od 70 zł za pracownika, wszystko netto) + wpis "Cennik" w menu. Karta "Księgi rachunkowe" dodaje kolejny link do `/pelna-ksiegowosc` | E2 (dodatkowy link), E4 (zmiana treści strony głównej) |
+
+Stan danych na 2026-12-08 (okno 11.11–8.12 vs 14.10–10.11, orientacyjnie): 7 vs 11 kliknięć, 309 vs 275 wyświetleń, CTR 2,3% vs 4,0%, pozycja 6,8 vs 9,0. Strona główna 6 vs 10 kliknięć przy pozycji 5,1. `/pelna-ksiegowosc` poz. 32,4 (18 wyśw.), `/ksiegowosc-spolki-zoo` poz. 22,7 (18 wyśw.). Próbki są małe, więc to nie rozstrzyga E2 ani E4.
+
 ## Eksperymenty do rozstrzygnięcia
 
 | ID | Segment | Baza (2026-09-14 → 2026-10-11) | KPI | Reguła decyzyjna | Status |
 | --- | --- | --- | --- | --- | --- |
 | E1 | `księgi przychodów i rozchodów zduńska wola` na `/kpir-ryczalt` | 17 wyśw., 0 klik., CTR 0%, poz. 3,8 | CTR i kliknięcia | — | **ZAMKNIĘTY: ODRZUCONY** (audyt 2026-10-14) — nie testować dalej na tej stronie bez nowych danych |
-| E2 | `księgi rachunkowe zduńska wola` na `/pelna-ksiegowosc` | 10 wyśw., poz. 24 (siostrzane: `/ksiegowosc-spolki-zoo` 12,5, `/` 28,5) | Pozycja względna | **Wsparcie:** `/pelna-ksiegowosc` wyprzedza obie strony siostrzane. **Niejednoznaczne:** <20 wyśw. | **OTWARTY, zasilony nowymi linkami 2026-10-20** — oceń od 2026-11-17 |
+| E2 | `księgi rachunkowe zduńska wola` na `/pelna-ksiegowosc` | 10 wyśw., poz. 24 (siostrzane: `/ksiegowosc-spolki-zoo` 12,5, `/` 28,5) | Pozycja względna | **Wsparcie:** `/pelna-ksiegowosc` wyprzedza obie strony siostrzane. **Niejednoznaczne:** <20 wyśw. | **OTWARTY, zasilony nowymi linkami 2026-10-20; kolejny link dodany 2026-12-11 (karta "Księgi rachunkowe" w cenniku)** — okno oceny liczyć od 2026-12-11, najwcześniej audyt po 2027-01-08 |
 | E3 | `biuro rachunkowe zduńska wola` na `/` | 75 wyśw., 1 klik., CTR 1,33%, poz. 8,9 | Pozycja | Poz. < 15 | **ZAMKNIĘTY: WSPARTY** (pozycja) — ale kliknięcia/CTR na tej frazie pogorszyły się, patrz E4 |
-| E4 | Mobile, strona `/` | 0 klik., 52 wyśw., CTR 0%, poz. 7,7 (2026-09-14→10-11) | CTR mobile | **Odrzucenie:** CTR nadal 0% przy ≥50 wyśw. i poz. ≤10 po dwóch kolejnych oknach | **OTWARTY** — wymaga ręcznej inspekcji żywego renderowania mobile (środowisko audytu nie ma dostępu do domeny) |
+| E4 | Mobile, strona `/` | 0 klik., 52 wyśw., CTR 0%, poz. 7,7 (2026-09-14→10-11) | CTR mobile | **Odrzucenie:** CTR nadal 0% przy ≥50 wyśw. i poz. ≤10 po dwóch kolejnych oknach | **OTWARTY** — od 2026-10-30 hero bez `reveal-up`, od 2026-12-11 doszedł cennik; wymaga ręcznej inspekcji żywego renderowania mobile (środowisko audytu nie ma dostępu do domeny) |
 
 ## Harmonogram
 
