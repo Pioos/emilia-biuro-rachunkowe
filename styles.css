@@ -1422,6 +1422,49 @@ button:focus-visible {
 }
 
 /* ======================================================
+   OUTSOURCING KSIĘGOWOŚCI SPÓŁEK
+   ====================================================== */
+.outsourcing {
+  background: var(--bg-alt);
+}
+
+.outsourcing-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.2rem;
+}
+
+.outsourcing-card {
+  padding: 1.8rem 1.6rem;
+  background: rgba(255, 255, 255, .03);
+  border: 1px solid rgba(201, 168, 76, .18);
+  border-radius: 6px;
+}
+
+.outsourcing-card h3 {
+  margin-bottom: .6rem;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--text-main);
+}
+
+.outsourcing-card p {
+  font-size: .92rem;
+  line-height: 1.7;
+  color: var(--text-muted);
+}
+
+.outsourcing-cta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2.5rem;
+}
+
+/* ======================================================
    CENNIK
    ====================================================== */
 .pricing-grid {
@@ -1476,6 +1519,16 @@ button:focus-visible {
   font-size: .9rem;
   line-height: 1.65;
   color: var(--text-muted);
+}
+
+.price-card--featured {
+  grid-column: 1 / -1;
+  background: rgba(201, 168, 76, .07);
+  border-color: rgba(201, 168, 76, .5);
+}
+
+.price-value--text {
+  font-size: 1.8rem;
 }
 
 .pricing-cta {
